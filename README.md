@@ -5,7 +5,7 @@ task_categories:
   - question-answering
 language:
   - en
-pretty_name: US Short-Term Rental Municipal Ordinance Dataset (45 Markets)
+pretty_name: US Short-Term Rental Municipal Ordinance Dataset (80 Markets)
 size_categories:
   - n<1K
 tags:
@@ -16,11 +16,11 @@ tags:
   - us-census
 ---
 
-# US Short-Term Rental Municipal Ordinance Dataset (45 Markets)
+# US Short-Term Rental Municipal Ordinance Dataset (80 Markets)
 
-A primary-source, structured open dataset of municipal and county short-term rental (STR) ordinances across **45 high-demand US jurisdictions** spanning **14 states** (`AZ`, `CA`, `CO`, `FL`, `GA`, `NJ`, `NV`, `NY`, `PA`, `SC`, `TN`, `TX`, `UT`, `VT`).
+A primary-source, structured open dataset of municipal and county short-term rental (STR) ordinances across **80 high-demand US jurisdictions** spanning **25 states** (`AZ`, `CA`, `CO`, `FL`, `GA`, `HI`, `ID`, `MA`, `ME`, `MT`, `NC`, `NJ`, `NM`, `NV`, `NY`, `OR`, `PA`, `RI`, `SC`, `TN`, `TX`, `UT`, `VT`, `WA`, `WY`).
 
-Every record separates **incorporated cities** (`26`), **active minor civil division towns/townships** (`8`, US Census `FUNCSTAT=A`), and **unincorporated counties** (`11`) using US Census FIPS codes (`state_fips`, `county_fips`, `place_fips`, `cousub_fips`) and cites an official `.gov` portal or contracted municipal codifier (Municode, eCode360, American Legal, Code Publishing).
+Every record separates **incorporated cities** (`45`), **active minor civil division towns/townships** (`12`, US Census `FUNCSTAT=A`), and **unincorporated counties** (`23`) using US Census FIPS codes (`state_fips`, `county_fips`, `place_fips`, `cousub_fips`) and cites an official `.gov` portal or contracted municipal codifier (Municode, eCode360, American Legal, Code Publishing).
 
 - **Canonical Web Index & Live Address Lookup:** [https://strpermitindex.com](https://strpermitindex.com)
 - **Live Zero-Auth REST API:** `https://strpermitindex.com/api/v1/query` & `https://strpermitindex.com/api/v1/resolve-address`
@@ -32,10 +32,10 @@ Every record separates **incorporated cities** (`26`), **active minor civil divi
 
 | File | Format | Records | Description |
 | --- | --- | ---: | --- |
-| [`data/us_str_ordinances_45_markets.json`](./data/us_str_ordinances_45_markets.json) | JSON (UTF-8) | 45 | Full structured dataset including nested `census_match`, `investor_traps`, `primary_code_excerpts`, and compliance summaries. |
-| [`data/us_str_ordinances_45_markets.csv`](./data/us_str_ordinances_45_markets.csv) | RFC-4180 CSV | 45 | Flat 28-column tabular export ready for pandas, DuckDB, R, SQL, and HuggingFace Datasets. |
+| [`data/us_str_ordinances_80_markets.json`](./data/us_str_ordinances_80_markets.json) | JSON (UTF-8) | 80 | Full structured dataset including nested `census_match`, `investor_traps`, `primary_code_excerpts`, and compliance summaries. |
+| [`data/us_str_ordinances_80_markets.csv`](./data/us_str_ordinances_80_markets.csv) | RFC-4180 CSV | 80 | Flat 28-column tabular export ready for pandas, DuckDB, R, SQL, and HuggingFace Datasets. |
 
-## Data Dictionary (`us_str_ordinances_45_markets.csv`)
+## Data Dictionary (`us_str_ordinances_80_markets.csv`)
 
 | Column | Type | Description |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ Every record separates **incorporated cities** (`26`), **active minor civil divi
 | `local_contact_requirement` | `string` | 24/7 local contact radius and response-time mandate. |
 | `fine_schedule_summary` | `string` | Administrative citation and penalty schedule for unpermitted operation or violations. |
 
-The JSON file (`data/us_str_ordinances_45_markets.json`) additionally includes `mailing_city_trap_note`, `cap_details`, `parking_rule_summary`, `investor_traps`, `last_major_change`, `renewal_and_revocation_rules`, and `primary_code_excerpts`.
+The JSON file (`data/us_str_ordinances_80_markets.json`) additionally includes `mailing_city_trap_note`, `cap_details`, `parking_rule_summary`, `investor_traps`, `last_major_change`, `renewal_and_revocation_rules`, and `primary_code_excerpts`.
 
 ## Methodology
 
@@ -82,7 +82,7 @@ The JSON file (`data/us_str_ordinances_45_markets.json`) additionally includes `
 import pandas as pd
 
 df = pd.read_csv(
-    "data/us_str_ordinances_45_markets.csv",
+    "data/us_str_ordinances_80_markets.csv",
     dtype={"state_fips": str, "county_fips": str, "place_fips": str, "cousub_fips": str},
 )
 print(df[["slug", "state", "investor_non_owner_occupied_legal", "permit_cap", "waitlist_status"]].head(10))
