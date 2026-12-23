@@ -14,11 +14,12 @@ tags:
   - short-term-rentals
   - open-data
   - us-census
+  - benchmark
 ---
 
 # US Short-Term Rental Municipal Ordinance Dataset (83 Markets)
 
-A primary-source, structured open dataset of municipal and county short-term rental (STR) ordinances across **83 high-demand US jurisdictions** spanning **26 states** (`AZ`, `CA`, `CO`, `FL`, `GA`, `HI`, `ID`, `LA`, `MA`, `ME`, `MT`, `NC`, `NJ`, `NM`, `NV`, `NY`, `OR`, `PA`, `RI`, `SC`, `TN`, `TX`, `UT`, `VT`, `WA`, `WY`).
+A primary-source, structured open dataset and evaluation benchmark of municipal and county short-term rental (STR) ordinances across **83 high-demand US jurisdictions** spanning **26 states** (`AZ`, `CA`, `CO`, `FL`, `GA`, `HI`, `ID`, `LA`, `MA`, `ME`, `MT`, `NC`, `NJ`, `NM`, `NV`, `NY`, `OR`, `PA`, `RI`, `SC`, `TN`, `TX`, `UT`, `VT`, `WA`, `WY`).
 
 Every record separates **incorporated cities** (`48`), **active minor civil division towns/townships** (`12`, US Census `FUNCSTAT=A`), and **unincorporated counties** (`23`) using US Census FIPS codes (`state_fips`, `county_fips`, `place_fips`, `cousub_fips`) and cites an official `.gov` portal or contracted municipal codifier (Municode, eCode360, American Legal, Code Publishing).
 
@@ -26,7 +27,19 @@ Every record separates **incorporated cities** (`48`), **active minor civil divi
 - **Live Zero-Auth REST API:** `https://strpermitindex.com/api/v1/check`, `https://strpermitindex.com/api/v1/compare`, `https://strpermitindex.com/api/v1/query`, & `https://strpermitindex.com/api/v1/resolve-address`
 - **OpenAPI 3.1 Spec:** `https://strpermitindex.com/openapi.json`
 - **MCP Server (AI Assistants):** [https://github.com/akashdesai-personal/specverify-mcp](https://github.com/akashdesai-personal/specverify-mcp)
+- **Reference Agents (`str-deal-checker`):** [https://github.com/akashdesai-personal/specverify-examples](https://github.com/akashdesai-personal/specverify-examples)
+- **Evaluation Companion:** `str-permit-index/benchmarks` (50 deterministic STR compliance & boundary-trap prompts grounded in these 83 markets, verifiable against the live zero-auth API at `https://strpermitindex.com/api/v1/*`)
 - **License:** [CC-BY-4.0](./LICENSE)
+
+## Evaluation Companion (`str-permit-index/benchmarks`)
+
+This dataset serves as the deterministic ground-truth corpus for the **STR Permit Index benchmark suite** (`str-permit-index/benchmarks/str-prompts.json`, 50 primary-source questions). Researchers and agent builders can evaluate retrieval, RAG, and tool-use accuracy across:
+
+- **USPS Mailing-City vs. Incorporated/County Boundary Traps** (e.g., South Lake Tahoe `96150` city vs. Unincorporated El Dorado County, and active MCD towns/townships with `FUNCSTAT=A`).
+- **Legality Tier & Permit Cap Reasoning** (`owner_occupied_legal` vs. `investor_non_owner_occupied_legal`, hard `permit_cap`, `waitlist_status`, `buffer_distance_ft`, and `permit_transferable_on_sale`).
+- **30+ Day Medium-Term Rental (MTR) Exemptions & Tax Compliance** (`mtr_30_day_legal`, `min_stay_exempt_nights`, `tot_tax_pct`, and `airbnb_auto_remits_tot`).
+
+All 83 records can be cross-verified live without an API key via `https://strpermitindex.com/api/v1/check`, `https://strpermitindex.com/api/v1/compare`, and `https://strpermitindex.com/api/v1/query`.
 
 ## Files
 
