@@ -5,7 +5,7 @@ task_categories:
   - question-answering
 language:
   - en
-pretty_name: US Short-Term Rental Municipal Ordinance Dataset (80 Markets)
+pretty_name: US Short-Term Rental Municipal Ordinance Dataset (83 Markets)
 size_categories:
   - n<1K
 tags:
@@ -16,14 +16,14 @@ tags:
   - us-census
 ---
 
-# US Short-Term Rental Municipal Ordinance Dataset (80 Markets)
+# US Short-Term Rental Municipal Ordinance Dataset (83 Markets)
 
-A primary-source, structured open dataset of municipal and county short-term rental (STR) ordinances across **80 high-demand US jurisdictions** spanning **25 states** (`AZ`, `CA`, `CO`, `FL`, `GA`, `HI`, `ID`, `MA`, `ME`, `MT`, `NC`, `NJ`, `NM`, `NV`, `NY`, `OR`, `PA`, `RI`, `SC`, `TN`, `TX`, `UT`, `VT`, `WA`, `WY`).
+A primary-source, structured open dataset of municipal and county short-term rental (STR) ordinances across **83 high-demand US jurisdictions** spanning **26 states** (`AZ`, `CA`, `CO`, `FL`, `GA`, `HI`, `ID`, `LA`, `MA`, `ME`, `MT`, `NC`, `NJ`, `NM`, `NV`, `NY`, `OR`, `PA`, `RI`, `SC`, `TN`, `TX`, `UT`, `VT`, `WA`, `WY`).
 
-Every record separates **incorporated cities** (`45`), **active minor civil division towns/townships** (`12`, US Census `FUNCSTAT=A`), and **unincorporated counties** (`23`) using US Census FIPS codes (`state_fips`, `county_fips`, `place_fips`, `cousub_fips`) and cites an official `.gov` portal or contracted municipal codifier (Municode, eCode360, American Legal, Code Publishing).
+Every record separates **incorporated cities** (`48`), **active minor civil division towns/townships** (`12`, US Census `FUNCSTAT=A`), and **unincorporated counties** (`23`) using US Census FIPS codes (`state_fips`, `county_fips`, `place_fips`, `cousub_fips`) and cites an official `.gov` portal or contracted municipal codifier (Municode, eCode360, American Legal, Code Publishing).
 
 - **Canonical Web Index & Live Address Lookup:** [https://strpermitindex.com](https://strpermitindex.com)
-- **Live Zero-Auth REST API:** `https://strpermitindex.com/api/v1/query` & `https://strpermitindex.com/api/v1/resolve-address`
+- **Live Zero-Auth REST API:** `https://strpermitindex.com/api/v1/check`, `https://strpermitindex.com/api/v1/compare`, `https://strpermitindex.com/api/v1/query`, & `https://strpermitindex.com/api/v1/resolve-address`
 - **OpenAPI 3.1 Spec:** `https://strpermitindex.com/openapi.json`
 - **MCP Server (AI Assistants):** [https://github.com/akashdesai-personal/specverify-mcp](https://github.com/akashdesai-personal/specverify-mcp)
 - **License:** [CC-BY-4.0](./LICENSE)
@@ -32,10 +32,10 @@ Every record separates **incorporated cities** (`45`), **active minor civil divi
 
 | File | Format | Records | Description |
 | --- | --- | ---: | --- |
-| [`data/us_str_ordinances_80_markets.json`](./data/us_str_ordinances_80_markets.json) | JSON (UTF-8) | 80 | Full structured dataset including nested `census_match`, `investor_traps`, `primary_code_excerpts`, and compliance summaries. |
-| [`data/us_str_ordinances_80_markets.csv`](./data/us_str_ordinances_80_markets.csv) | RFC-4180 CSV | 80 | Flat 28-column tabular export ready for pandas, DuckDB, R, SQL, and HuggingFace Datasets. |
+| [`data/us_str_ordinances_83_markets.json`](./data/us_str_ordinances_83_markets.json) | JSON (UTF-8) | 83 | Full structured dataset including nested `census_match`, `investor_traps`, `primary_code_excerpts`, smart link-outs (`official_waitlist_url`, `official_zoning_map_url`), and compliance summaries. |
+| [`data/us_str_ordinances_83_markets.csv`](./data/us_str_ordinances_83_markets.csv) | RFC-4180 CSV | 83 | Flat 30-column tabular export ready for pandas, DuckDB, R, SQL, and HuggingFace Datasets. |
 
-## Data Dictionary (`us_str_ordinances_80_markets.csv`)
+## Data Dictionary (`us_str_ordinances_83_markets.csv`)
 
 | Column | Type | Description |
 | --- | --- | --- |
@@ -61,6 +61,8 @@ Every record separates **incorporated cities** (`45`), **active minor civil divi
 | `annual_permit_fee_usd` | `number \| null` | Annual STR permit or registration fee in USD, where published. |
 | `ordinance_citation` | `string` | Primary municipal or county code chapter/section citation. |
 | `official_source_url` | `string` | Verified primary-source `.gov` portal or official municipal codifier URL. |
+| `official_waitlist_url` | `string \| null` | Verified official municipal waitlist or lottery portal URL where published (`null` otherwise). |
+| `official_zoning_map_url` | `string \| null` | Verified official municipal/ArcGIS STR zoning or eligibility map URL where published (`null` otherwise). |
 | `verified_at` | `string` | ISO-8601 UTC timestamp of the last primary-source verification. |
 | `zoning_districts_summary` | `string` | Summary of permitted and prohibited zoning districts for STR operation. |
 | `occupancy_limit_formula` | `string` | Codified guest occupancy limit formula (e.g., per-bedroom caps, daytime vs. overnight limits). |
@@ -68,7 +70,7 @@ Every record separates **incorporated cities** (`45`), **active minor civil divi
 | `local_contact_requirement` | `string` | 24/7 local contact radius and response-time mandate. |
 | `fine_schedule_summary` | `string` | Administrative citation and penalty schedule for unpermitted operation or violations. |
 
-The JSON file (`data/us_str_ordinances_80_markets.json`) additionally includes `mailing_city_trap_note`, `cap_details`, `parking_rule_summary`, `investor_traps`, `last_major_change`, `renewal_and_revocation_rules`, and `primary_code_excerpts`.
+The JSON file (`data/us_str_ordinances_83_markets.json`) additionally includes `mailing_city_trap_note`, `cap_details`, `parking_rule_summary`, `investor_traps`, `last_major_change`, `renewal_and_revocation_rules`, and `primary_code_excerpts`.
 
 ## Methodology
 
@@ -82,7 +84,7 @@ The JSON file (`data/us_str_ordinances_80_markets.json`) additionally includes `
 import pandas as pd
 
 df = pd.read_csv(
-    "data/us_str_ordinances_80_markets.csv",
+    "data/us_str_ordinances_83_markets.csv",
     dtype={"state_fips": str, "county_fips": str, "place_fips": str, "cousub_fips": str},
 )
 print(df[["slug", "state", "investor_non_owner_occupied_legal", "permit_cap", "waitlist_status"]].head(10))
