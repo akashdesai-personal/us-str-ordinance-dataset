@@ -314,7 +314,7 @@
     "annual_permit_fee_usd": 550,
     "parking_rule_summary": "Vehicles must park entirely on-site within designated parking spaces approved during permitting; street parking and off-site overflow parking are restricted, especially in mountain snow zones, and illegally parked vehicles face towing without notice (SBCDC § 84.28.080).",
     "ordinance_citation": "San Bernardino County Development Code Chapter 84.28 (SBCDC §§ 84.28.010–84.28.080)",
-    "official_source_url": "https://www.sbcounty.gov/",
+    "official_source_url": "https://main.sbcounty.gov/",
     "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
       "Per-owner portfolio cap of 2 STR permits across unincorporated San Bernardino County blocks scaling beyond two properties unless grandfathered under prior ordinance cutoffs.",
@@ -410,8 +410,8 @@
     "annual_permit_fee_usd": null,
     "parking_rule_summary": "Adequate on-site off-street parking is verified during the Planning Department TOT Certificate review; mountain/gateway zones (Yosemite West, Fish Camp, Wawona) prohibit roadway parking during winter snow operations (MCC § 17.108.180).",
     "ordinance_citation": "Mariposa County Code § 17.108.180 (Zoning); § 17.40.010.A.1 (AE Zone); Chapter 3.36 (TOT)",
-    "official_source_url": "https://www.mariposacounty.org/",
-    "verified_at": "2026-12-22T00:00:00Z",
+    "official_source_url": "https://www.mariposacounty.gov/",
+    "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
       "Hard 3-bedroom and 10-occupant ceiling for vacation rentals (approved on/after April 14, 2016) means buying a 4- or 5-bedroom home does not allow renting more than 3 bedrooms to transients.",
       "Septic capacity frequently bottlenecks occupancy to 2 persons per approved bedroom, and Environmental Health requires a certified pumper's report showing the septic tank was inspected/pumped within the last 3 years.",
@@ -506,8 +506,8 @@
     "annual_permit_fee_usd": null,
     "parking_rule_summary": "All guest parking must be accommodated on-site based on bedroom count per Permit Sonoma zoning permit standards; on-street overflow parking is prohibited in residential and narrow rural/fire-hazard corridors (§ 26-28-160).",
     "ordinance_citation": "Sonoma County Code § 26-28-160 (formerly § 26-88-120); Chapter 26C (Coastal); Chapter 4, Article VIII (Ord. No. 6427); Chapter 1 (§ 1-7)",
-    "official_source_url": "https://permitsonoma.org/",
-    "verified_at": "2026-12-22T00:00:00Z",
+    "official_source_url": "https://permit.sonomacounty.gov/",
+    "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
       "Both the TVR Zoning Permit and annual Vacation Rental License expire automatically upon property sale; a buyer cannot assume an existing permit, and new licenses are generally restricted to natural persons rather than LLCs/corporations.",
       "Every STR requires a Certified Property Manager who has passed a county exam and can respond to complaints within 1 hour during the day and 30 minutes during quiet hours, plus submit an online resolution report within 24 hours.",
@@ -639,7 +639,7 @@
     "owner_occupied_legal": "legal_open",
     "investor_non_owner_occupied_legal": "legal_capped_waitlist",
     "permit_cap": null,
-    "cap_details": "Four-tier STRO licensing system under SDMC § 510.0104 (licenses valid 2 years, non-transferable, 1 license per host): Tier 1 (<=20 days/yr, uncapped), Tier 2 (owner-occupied home sharing >=275 days/yr, uncapped), Tier 3 (whole-home outside Mission Beach, capped at 1% of housing stock — OPEN rolling availability with ~700–800 slots remaining, e.g. 772 remaining of ~5,661 cap as of Dec 18, 2026, no lottery currently required), Tier 4 (Mission Beach whole-home, capped at 30% of Mission Beach housing stock — FULL at 1,099 licenses with 0 remaining, lottery and waitlist CLOSED). Tier 3 & 4 fees are ~$1,129 license (2-year) + ~$41 application.",
+    "cap_details": "Four-tier STRO licensing system under SDMC § 510.0104 (licenses valid 2 years, non-transferable, 1 license per host): Tier 1 (<=20 days/yr, uncapped), Tier 2 (owner-occupied home sharing >=275 days/yr, uncapped), Tier 3 (whole-home outside Mission Beach, capped at 1% of housing stock — OPEN rolling availability with ~700–800 slots remaining, e.g. 772 remaining of ~5,661 cap as of Dec 18, 2026, no lottery currently required), Tier 4 (Mission Beach whole-home, capped at 30% of Mission Beach housing stock — FULL at 1,099 licenses with 0 remaining, lottery and waitlist CLOSED). Tier 3 & 4 fees are ~$1,129 license (2-year) + ~$41 application. Measure C (eff. May 1, 2025) sets zone-based TOT from 11.75% (Zone 1) to 12.75% (Zone 2) and 13.75% (Zone 3 — Downtown/bayfront).",
     "waitlist_status": "open",
     "buffer_distance_ft": null,
     "permit_transferable_on_sale": false,
@@ -655,7 +655,7 @@
     "investor_traps": [
       "Tier 3 (1% citywide outside Mission Beach) currently has ~700–800 open rolling slots with no lottery, whereas Tier 4 (Mission Beach 30% cap) is completely FULL (1,099 issued, 0 remaining) with its lottery and waitlist CLOSED—and all STRO licenses are strictly non-transferable on sale and require >=90 rented days/yr.",
       "Late-2026 applicants/renewers must execute a sworn Tenant Protection Ordinance (TPO) affidavit under penalty of perjury certifying no unlawful no-fault evictions or tenant displacement, while CA SB 346 (effective Jan 1, 2026) expands local platform data-sharing enforcement.",
-      "Measure C replaced San Diego's flat 10.5% TOT with a 3-zone TOT structure (11.75% Zone 1 coastal, 12.75% Zone 2, 13.75% Zone 3 downtown), and hosts must hold both an active TOT Certificate and Rental Unit Business Tax (RUBT) account before applying."
+      "Measure C (eff. May 1, 2025) replaced San Diego's flat 10.5% TOT with a 3-zone TOT structure ranging from 11.75% to 13.75% by proximity to the Convention Center (11.75% Zone 1 outer ring, 12.75% Zone 2 intermediate ring, 13.75% Zone 3 Downtown/bayfront; table figure 11.75% reflects the Zone 1 base rate), and hosts must hold both an active TOT Certificate and Rental Unit Business Tax (RUBT) account before applying."
     ],
     "last_major_change": "Late 2026: STRO Tier 3 (1% outside Mission Beach) remains OPEN on a rolling basis (~700–800 slots available, no lottery), while Tier 4 (Mission Beach 30% cap) is FULL with both lottery and waitlist CLOSED. City Council added a mandatory sworn Tenant Protection Ordinance (TPO) compliance affidavit (signed under penalty of perjury) alongside Measure C zone-based TOT rates (11.75% / 12.75% / 13.75%) and CA SB 346 (effective Jan 1, 2026).",
     "zoning_districts_summary": "Permitted in legally established dwelling units across residential and mixed-use zones under 4 STRO tiers (SDMC § 510.0104): Tier 1 (<=20 days/yr) & Tier 2 (owner-occupied >=275 days/yr) are uncapped citywide; Tier 3 (whole-home outside Mission Beach, 1% cap) is OPEN rolling (~700–800 slots available); Tier 4 (Mission Beach whole-home, 30% cap) is FULL with lottery and waitlist CLOSED (1 license per host).",
@@ -669,7 +669,7 @@
       "SDMC § 510.0109: The City Manager may issue administrative citations up to $1,000/day under Ch. 1 Art. 2 or revoke an STRO license for non-compliance, failure to cure after written notice, or violating state or local laws."
     ],
     "official_waitlist_url": "https://www.sandiego.gov/treasurer/short-term-residential-occupancy",
-    "official_zoning_map_url": "https://www.arcgis.com/home/webmap/viewer.html?webmap=41a1562ea3f14382b639ecc059011f8f"
+    "official_zoning_map_url": "https://sandiego.maps.arcgis.com/apps/instant/sidebar/index.html?appid=95c57169391d4f1c92aa57448807e2a9"
   },
   {
     "slug": "malibu-ca",
@@ -909,7 +909,7 @@
       "Austin City Code §§ 4-23-51 & 4-23-52: Establishes strict-liability daily fines up to $500 per violation and authorizes license revocation (with 6–12 month bar) for nuisance declarations or life-safety threats."
     ],
     "official_waitlist_url": null,
-    "official_zoning_map_url": "https://austin.maps.arcgis.com/apps/webappviewer/index.html?id=c7fecf32a2d946fabdf062285d58d40c"
+    "official_zoning_map_url": "https://maps.austintexas.gov/PropertyProfile/"
   },
   {
     "slug": "fredericksburg-tx",
@@ -1754,8 +1754,8 @@
     "annual_permit_fee_usd": 250,
     "parking_rule_summary": "Adequate off-street parking required as part of STR permit application and fire/safety inspection; properties >5 bedrooms or >11 occupants require Planning Board site plan review.",
     "ordinance_citation": "Town of Hunter Local Law No. 2 of 2023 (Short-Term Rental Law, §§ 1–15)",
-    "official_source_url": "https://townofhunterny.gov/short-term-rental-local-law-now-in-effect/",
-    "verified_at": "2026-12-22T00:00:00Z",
+    "official_source_url": "https://townofhunterny.gov/government/town-code-laws/",
+    "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
       "Properties with more than 5 bedrooms or occupancy over 11 guests trigger a full Planning Board site plan review, adding months of delay and engineering costs.",
       "Total upfront Year 1 municipal cost for a typical 4BR ski house is $900 ($550 permit + $175 application + $175 inspection; $75 re-inspection if failed), not just the base $250 1BR fee.",
@@ -2085,16 +2085,16 @@
     "permit_transferable_on_sale": false,
     "mtr_30_day_legal": false,
     "min_stay_exempt_nights": 181,
-    "tot_tax_pct": 4,
+    "tot_tax_pct": 14,
     "airbnb_auto_remits_tot": false,
     "annual_permit_fee_usd": null,
     "parking_rule_summary": "Permitted commercial/overlay STR buildings must comply with City Land Development Regulations parking ratios and condo/HOA rules; renting individual rooms is prohibited.",
     "ordinance_citation": "City of Miami Beach Code Section 142-1111 (Short-Term Rental of Apartment Units or Townhomes) & Section 102-386",
     "official_source_url": "https://www.miamibeachfl.gov/business/vacation-short-term-rentals/",
-    "verified_at": "2026-12-22T00:00:00Z",
+    "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
       "The 6-Month-and-1-Day Trap: 30-day and 90-day midterm rentals are ILLEGAL in single-family and most multifamily residential districts—leases must be at least 6 months and 1 day (181 days) under Sec. 142-1111.",
-      "Airbnb does NOT remit the City of Miami Beach 4% Resort Tax: hosts in permitted zones must register on resorttax.miamibeachfl.gov and file/pay monthly returns directly (total lodging tax stack is ~14%–15% including FL 6% sales + 1% county surtax + county CDT + 4% City Resort Tax).",
+      "Combined lodging tax stack is 14% (6% FL state sales tax + 1% Miami-Dade county discretionary surtax + 3% Miami-Dade Convention Development Tax + 4% City of Miami Beach Resort Tax); Airbnb does NOT remit the 4% City Resort Tax—hosts in permitted zones must register on resorttax.miamibeachfl.gov and file/pay monthly returns directly.",
       "Zero-tolerance advertising enforcement under Sec. 102-386: every listing must display both the City BTR number and Resort Tax account number; unpermitted listings trigger daily code compliance fines capped under Fla. Stat. § 162.09 ($1,000/day 1st; $5,000/day repeat)."
     ],
     "last_major_change": "Following City of Miami Beach v. Nichols, 314 So. 3d 313 (Fla. 3d DCA 2020) invalidating the $20,000–$100,000 fine tiers under Fla. Stat. § 162.09, City strictly enforces Sec. 142-1111 (6-month-and-1-day threshold) and Sec. 102-386 listing audits under state daily fine caps.",
@@ -2133,15 +2133,15 @@
     "permit_transferable_on_sale": false,
     "mtr_30_day_legal": true,
     "min_stay_exempt_nights": 28,
-    "tot_tax_pct": 5,
+    "tot_tax_pct": 12.5,
     "airbnb_auto_remits_tot": false,
     "annual_permit_fee_usd": 1040,
     "parking_rule_summary": "Must comply with Monroe County off-street parking and boat/trailer storage rules; properties in prohibited zones must explicitly advertise a 28-day minimum stay.",
     "ordinance_citation": "Monroe County Land Development Code Section 134-1 (Special Vacation Rental Permit)",
     "official_source_url": "https://www.monroecounty-fl.gov/701/Special-Vacation-Rental-Program",
-    "verified_at": "2026-12-22T00:00:00Z",
+    "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
-      "Airbnb does NOT collect or remit the 5% Monroe County Tourist Development Tax (TDT): hosts must register on the Monroe County Tax Collector TouristExpress portal and self-file/pay monthly (total tax stack is 12.5%: 6% FL sales + 1.5% county surtax + 5% TDT).",
+      "Combined lodging tax stack is 12.5% (6% FL state sales tax + 1.5% Monroe County discretionary surtax + 5% Monroe County Tourist Development Tax); Airbnb does NOT collect or remit the local 5% TDT—hosts must register on the Monroe County Tax Collector TouristExpress portal and self-file/pay monthly.",
       "Special Vacation Rental Permits ($1,040/yr) are strictly non-transferable on sale, and most canal-front single-family homes sit in IS/IS-M zoning where <28-day rentals are completely banned.",
       "Even in permitted zones, owners must hire/designate a county-licensed Vacation Rental Manager residing in the same Keys sub-area with 1-hour complaint response and pass an annual Fire Marshal life-safety inspection."
     ],
@@ -2181,16 +2181,16 @@
     "permit_transferable_on_sale": true,
     "mtr_30_day_legal": true,
     "min_stay_exempt_nights": 29,
-    "tot_tax_pct": 5,
+    "tot_tax_pct": 12.5,
     "airbnb_auto_remits_tot": false,
     "annual_permit_fee_usd": null,
     "parking_rule_summary": "Strict off-street parking and occupancy limits enforced under Sec. 122-1371; must display city transient medallion, maintain 24-hour local contact posted on exterior, and pass Fire Marshal inspections.",
     "ordinance_citation": "City of Key West Code of Ordinances Section 122-1371 (Transient Living Accommodations) & Section 18-147",
     "official_source_url": "https://www.cityofkeywest-fl.gov/",
-    "verified_at": "2026-12-22T00:00:00Z",
+    "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
       "Zero new general residential transient licenses: investors must buy a property with an existing transferable transient medallion (carrying a massive price premium) or underwrite 29+ day non-transient rentals.",
-      "Airbnb does NOT collect or remit the 5% Monroe County Tourist Development Tax—hosts must register and remit monthly via the Monroe County Tax Collector (12.5% total lodging tax stack).",
+      "Combined lodging tax stack is 12.5% (6% FL state sales tax + 1.5% Monroe County discretionary surtax + 5% Monroe County Tourist Development Tax); Airbnb does NOT collect or remit the local 5% TDT—hosts must register and remit monthly via the Monroe County Tax Collector.",
       "Delinquent annual BTR/medallion renewals after October 1 incur escalating monthly penalties (10% Oct up to 25% Jan) and risk forfeiting an irreplaceable grandfathered transient license."
     ],
     "last_major_change": "City maintains closed transient license pool under Sec. 122-1371 with annual July 1–October 1 BTR/medallion renewal cycle via GovBuilt portal and strict anti-advertising enforcement (§ 122-1371(d)(9)).",
@@ -2475,13 +2475,13 @@
     "parking_rule_summary": "All guest vehicles must park exclusively within designated on-site spaces (driveways or garages) rather than rural/residential streets under MCC Ch. 7.120 and §§ 20.64.290/21.64.290.",
     "ordinance_citation": "Monterey County Code Chapter 7.120 (Operation Licenses); § 21.64.290 (Inland); § 20.64.290 / Ord. 5439 (Coastal); Ch. 5.40 (TOT)",
     "official_source_url": "https://www.countyofmonterey.gov/government/departments-a-h/housing-community-development/planning-services/vacation-rentals",
-    "verified_at": "2026-12-22T00:00:00Z",
+    "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
       "Dual Inland vs. Coastal tracks: Inland rules (§ 21.64.290) took effect Oct 14, 2024, while the Coastal Vacation Rental Ordinance (Ord. 5439 / § 20.64.290) took effect Oct 24, 2025 after California Coastal Commission certification—requiring a Use Permit (Inland) or Coastal Development Permit (Coastal) for Commercial STRs (>3 stays/yr).",
       "Commercial Vacation Rentals (>3 stays/year) are completely prohibited in Big Sur, Carmel Highlands, Moss Landing residential, and Carmel Valley residential zones, and capped at 4% of housing stock elsewhere.",
-      "Under litigation in Monterey County Vacation Rental Alliance v. County of Monterey, enforcement of discriminatory non-resident and corporate/LLC ownership exclusions is suspended, while licensing ($965 base / $1,152.40 total), 300-ft neighbor notices, and TOT (10.5%, rising to 12.5% on Jan 1, 2027) remain strictly enforced."
+      "In June 2026 (Monterey County Vacation Rental Alliance v. County of Monterey, Case No. 24CV004922), Monterey County Superior Court Judge Thomas Wills struck down the ordinances' discriminatory non-resident and corporate/LLC ownership exclusions under the Dormant Commerce Clause and Equal Protection Clause while severing and preserving the rest of the regime—licensing ($965 base / $1,152.40 total), 300-ft neighbor notices, and TOT (10.5%, rising to 12.5% on Jan 1, 2027) remain strictly enforced."
     ],
-    "last_major_change": "October 24, 2025: Coastal Vacation Rental Ordinance (Ord. 5439 / § 20.64.290) took effect following August 13, 2025 Coastal Commission certification, complementing the Inland Ordinance (§ 21.64.290, effective Oct 14, 2024); TOT rises from 10.5% to 12.5% on Jan 1, 2027.",
+    "last_major_change": "June 2026: Monterey County Superior Court Judge Thomas Wills (MCVRA v. County of Monterey, No. 24CV004922) struck down and severed the discriminatory non-resident and corporate/LLC ownership exclusions as unconstitutional while preserving the broader Inland (§ 21.64.290, eff. Oct 14, 2024) and Coastal (Ord. 5439 / § 20.64.290, eff. Oct 24, 2025) vacation rental ordinances; TOT rises from 10.5% to 12.5% on Jan 1, 2027.",
     "zoning_districts_summary": "Homestays and Limited Vacation Rentals (<=3 whole-house rentals/yr) are permitted countywide with a Ch. 7.120 License; Commercial Vacation Rentals (>3/yr) require an Inland Use Permit (§ 21.64.290) or Coastal Development Permit (§ 20.64.290), are capped at 4% of housing stock, and are banned in Big Sur, Carmel Highlands, Moss Landing residential, and Carmel Valley residential zones.",
     "occupancy_limit_formula": "2 persons per bedroom, subject to overall permit/septic capacity caps (typically capped at 10 occupants total) under MCC §§ 20.64.290 and 21.64.290.",
     "minimum_stay_nights": "No minimum stay per booking for licensed categories (Limited Vacation Rentals are capped at 3 whole-house stays per calendar year); ordinances govern stays of 30 consecutive days or less (31+ days exempt).",
@@ -3961,7 +3961,7 @@
     "airbnb_auto_remits_tot": false,
     "annual_permit_fee_usd": 0,
     "parking_rule_summary": "Must comply with general residential off-street parking and minimum property standards; the enjoined Ch. 42B rules would additionally cap parking and ban commercial events/nuisances if reinstated.",
-    "ordinance_citation": "Dallas City Code Chapter 44, Article V (Hotel Occupancy Tax); enjoined Chapter 42B & Dallas Development Code § 51A-4.205 (Ord. Nos. 32476 & 32477); City of Dallas v. DSTRA, No. 25-0748 (Tex. rev. granted Oct. 23, 2026)",
+    "ordinance_citation": "Dallas City Code Chapter 44, Article V (Hotel Occupancy Tax); enjoined Chapter 42B (Ord. No. 32473) & Dallas Development Code § 51A-4.205 (Ord. No. 32482); City of Dallas v. DSTRA, No. 25-0748 (Tex. rev. granted Oct. 23, 2026)",
     "official_source_url": "https://codelibrary.amlegal.com/codes/dallas/latest/overview",
     "verified_at": "2026-12-23T00:00:00Z",
     "investor_traps": [
@@ -3970,7 +3970,7 @@
       "General nuisance, noise, trash, and minimum property standards remain actively enforced by Code Compliance even while Ch. 42B registration and § 51A-4.205 zoning enforcement are stayed."
     ],
     "last_major_change": "October 23, 2026: Texas Supreme Court granted review in City of Dallas v. DSTRA (No. 25-0748), setting oral arguments for January 14, 2027; the temporary injunction blocking Dallas's June 2023 single-family STR ban (§ 51A-4.205) and Ch. 42B registration remains in effect pending ruling.",
-    "zoning_districts_summary": "Currently operating citywide under temporary injunction blocking the June 2023 zoning ban; if Ordinance 32476 (§ 51A-4.205) takes effect following Texas Supreme Court review, 'short-term rental lodging' would be restricted to multifamily, mixed-use, commercial, and central area districts and barred in single-family residential zones.",
+    "zoning_districts_summary": "Currently operating citywide under temporary injunction blocking the June 2023 zoning ban; if Ordinance 32482 (§ 51A-4.205) takes effect following Texas Supreme Court review, 'short-term rental lodging' would be restricted to multifamily, mixed-use, commercial, and central area districts and barred in single-family residential zones.",
     "occupancy_limit_formula": "No active STR-specific occupancy cap is enforced under the stayed Ch. 42B (which proposes 3 persons per bedroom up to 12 guests); general Dallas Housing/Building Code occupancy and anti-nuisance rules currently govern.",
     "minimum_stay_nights": "No statutory minimum stay; rentals of fewer than 30 consecutive days are classified as hotels subject to mandatory 15% combined HOT (9% City + 6% State) and City HOT registration.",
     "renewal_and_revocation_rules": "City HOT registration is mandatory and free (no annual renewal fee while Ch. 42B is enjoined); delinquent monthly HOT filings incur a 15% penalty plus 10% annual interest. If Ch. 42B takes effect, annual registration and violation-based revocation would apply.",
@@ -3981,6 +3981,6 @@
       "Dallas Development Code § 51A-4.205 & City Code Ch. 42B (currently enjoined in City of Dallas v. DSTRA, Tex. No. 25-0748): Would restrict STRs to commercial/mixed-use/multifamily zones and mandate annual registration, 1-hour local contact, and 12-guest caps if the injunction is overturned."
     ],
     "official_waitlist_url": null,
-    "official_zoning_map_url": "https://dallasgis.maps.arcgis.com/apps/instant/minimalist/index.html?appid=807494fddae04830852e4b13e6847979"
+    "official_zoning_map_url": "https://experience.arcgis.com/experience/c1ac5a0d0c4044f6976e6294409185a2"
   }
 ]
