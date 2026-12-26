@@ -25,6 +25,7 @@ Every record separates **incorporated cities** (`48`), **active minor civil divi
 
 - **Canonical Web Index & Live Address Lookup:** [https://strpermitindex.com](https://strpermitindex.com)
 - **Live Zero-Auth REST API:** `https://strpermitindex.com/api/v1/check`, `https://strpermitindex.com/api/v1/compare`, `https://strpermitindex.com/api/v1/query`, & `https://strpermitindex.com/api/v1/resolve-address`
+- **Hosted Streamable HTTP MCP Endpoint:** `POST https://strpermitindex.com/mcp` (JSON-RPC 2.0, zero auth)
 - **OpenAPI 3.1 Spec:** `https://strpermitindex.com/openapi.json`
 - **MCP Server (AI Assistants):** [https://github.com/akashdesai-personal/specverify-mcp](https://github.com/akashdesai-personal/specverify-mcp)
 - **Reference Agents (`str-deal-checker`):** [https://github.com/akashdesai-personal/specverify-examples](https://github.com/akashdesai-personal/specverify-examples)
@@ -93,6 +94,8 @@ The JSON file (`data/us_str_ordinances_83_markets.json`) additionally includes `
 
 ## Quickstart
 
+### Python (`pandas`)
+
 ```python
 import pandas as pd
 
@@ -101,6 +104,41 @@ df = pd.read_csv(
     dtype={"state_fips": str, "county_fips": str, "place_fips": str, "cousub_fips": str},
 )
 print(df[["slug", "state", "investor_non_owner_occupied_legal", "permit_cap", "waitlist_status"]].head(10))
+```
+
+### Live Zero-Auth API (`curl`)
+
+```bash
+curl -sS "https://strpermitindex.com/api/v1/check?slug=south-lake-tahoe-ca&format=compact"
+```
+
+### Hosted Streamable HTTP MCP (`POST /mcp`)
+
+```bash
+curl -sS -X POST https://strpermitindex.com/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_str_verdict","arguments":{"slug":"south-lake-tahoe-ca","format":"compact"}}}'
+```
+
+### Node.js / TypeScript
+
+```ts
+async function main(): Promise<void> {
+  const res = await fetch("https://strpermitindex.com/mcp", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      jsonrpc: "2.0",
+      id: 1,
+      method: "tools/list",
+    }),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data: unknown = await res.json();
+  console.log(JSON.stringify(data, null, 2));
+}
+
+main().catch(console.error);
 ```
 
 ## Mandatory Legal & Non-HOA Disclaimer

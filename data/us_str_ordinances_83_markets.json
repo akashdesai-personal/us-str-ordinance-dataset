@@ -2752,7 +2752,7 @@
     "investor_non_owner_occupied_legal": "banned",
     "permit_cap": null,
     "cap_details": "Whole-home / unhosted Vacation Rentals (where the host is not present on-site) are strictly BANNED citywide under SMMC Chapter 6.20. Only owner/primary-resident-occupied 'Home-Sharing' (renting <=1+ bedrooms while the primary resident lives on-site throughout the stay) is permitted with an active Home-Sharing Permit and Business License (limited to 1 home-share unit per host).",
-    "waitlist_status": "open",
+    "waitlist_status": "closed_banned",
     "buffer_distance_ft": null,
     "permit_transferable_on_sale": false,
     "mtr_30_day_legal": true,
